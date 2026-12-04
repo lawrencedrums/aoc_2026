@@ -1,4 +1,5 @@
 mod day_1;
+mod day_2;
 
 use std::env;
 use std::fs::read_to_string;
@@ -13,6 +14,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     let day: u32 = args[1].parse()?;
     match day {
         1 => println!("{:?}", day_1::solve(&read_to_string("input/1-1.txt")?)?),
+        2 => println!("{:?}", day_2::solve(&read_to_string("input/2-1.txt")?)?),
         _ => {
             eprintln!("Day {day} not found!");
             process::exit(1);
